@@ -6,7 +6,7 @@ locals {
   name        = "redshift"
   environment = "test"
   label_order = ["environment", "name"]
-  region      = "us-east-1"
+  region      = "ca-central-1"
 }
 
 ##--------------------------------------------------------
